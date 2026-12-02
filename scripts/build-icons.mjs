@@ -12,8 +12,8 @@ const SLATE='#36434c',RIM='#7d8b93',CHALK='#efeee7';
 
 // 16-unit grid: at 16px one unit is one pixel. The rim stays one device pixel wide at every size.
 export function iconSVG(state,px){
- const rim=Math.max(16/px,.125),inset=1+rim/2;
- const tile=`<rect x="1" y="1" width="14" height="14" rx="3.5" fill="${SLATE}"/><rect x="${inset}" y="${inset}" width="${16-2*inset}" height="${16-2*inset}" rx="${3.5-rim/2}" fill="none" stroke="${RIM}" stroke-width="${rim}" stroke-opacity=".9"/>`;
+ const rim=Math.max(16/px,.125),inset=rim/2;
+ const tile=`<rect x="0" y="0" width="16" height="16" rx="4" fill="${SLATE}"/><rect x="${inset}" y="${inset}" width="${16-2*inset}" height="${16-2*inset}" rx="${4-rim/2}" fill="none" stroke="${RIM}" stroke-width="${rim}" stroke-opacity=".9"/>`;
  const writing=opacity=>`<g fill="${CHALK}" opacity="${opacity}"><rect x="4" y="5" width="8" height="2" rx="1"/><rect x="4" y="9" width="5" height="2" rx="1"/></g>`;
  const stroke=opacity=>`<path d="M4.2 11c2.1-.9 4.7-2.6 7.6-5.4" stroke="${CHALK}" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="${opacity}"/>`;
  const mark={
